@@ -19,4 +19,35 @@ The `namespace` property is the namespace of item, well known as `minecraft:item
 
 The `name` property is the name of item, this will be displayed on screen when player held the item.
 
-The `texture` property is the path of item texture.
+The `texture` property is the path of item texture. This will be located at `textures/items/your_item_name.png`, **DO NOT INCLUDE EXTENSION AND PATH**
+
+# Additional properties
+
+`allow_off_hand`: if true, you can equip this item in offhand, but You must use my [OffHand](https://poggit.pmmp.io/p/OffHand) to use this, default is false.
+
+`can_destroy_in_creative`: if true, you can destroy the blocks in creative, default is false.
+
+`creative_category`: This is the cartegory of item, 1 is construction, 2 is nature, 3 is items, default is 1.
+
+`hand_equipped`: must be true to equip this on hand, default is true.
+
+`max_stack_size`: The max stacks of the item's size, default is 64.
+
+`mining_speed`: speed of mining, default is 1. (TODO: find out how to use this)
+
+# Example config
+
+```yaml
+items:
+  hammer:
+    id: 1001
+    meta: 0
+    namespace: "custom:hammer"
+    name: hammer
+    allow_off_hand: true
+    max_stack_size: 64
+    texture: hammer
+    durable: true
+    max_durability: 64
+    mining_speed: 10
+```
