@@ -6,6 +6,8 @@ Before using this plugin, please check and use the following sections
 
 3. We are not responsible for any errors that are not related to my plugin or due to not reading the above
 
+4. This is not for edit existing item
+
 # Note
 
 When providing a resource pack, please enable resource pack enforcement in resource_packs.yml. If the player does not apply the resource pack, client crashes may occur
