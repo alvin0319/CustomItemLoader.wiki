@@ -15,7 +15,7 @@ The `id` property is the id of item. The id must not be duplicated with existing
 
 The `meta` property is meta(damage) of item, but it must be always 0(zero) because I didn't implemented complex data.
 
-The `namespace` property is the namespace of item, well known as `minecraft:item_name`, but you can't use minecraft's namespace because they blocked minecraft namespace. You can write this as `yourawesomeitemnamespace:your_awesome_item_name`
+The `namespace` property is the identifier of item, well known as `minecraft:item_name`, but you can't use minecraft's namespace because they blocked minecraft namespace. You can write this as `yourawesomeitemnamespace:your_awesome_item_name`
 
 The `name` property is the name of item, this will be displayed on screen when player held the item.
 
@@ -25,15 +25,15 @@ The `texture` property is the path of item texture. This will be located at `tex
 
 `allow_off_hand`: if true, you can equip this item in offhand, but You must use my [OffHand](https://poggit.pmmp.io/p/OffHand) to use this, default is false.
 
-`can_destroy_in_creative`: if true, you can destroy the blocks in creative, default is false.
+`can_destroy_in_creative`: if true, you can destroy the blocks in creative, default is false. (integer format)
 
-`creative_category`: This is the cartegory of item, 1 is construction, 2 is nature, 3 is items, default is 1.
+`creative_category`: This is the cartegory of item, 1 is construction, 2 is nature, 3 is items, default is 1. (boolen format)
 
-`hand_equipped`: must be true to equip this on hand, default is true.
+`hand_equipped`: must be true to equip this on hand, default is true. (boolen format)
 
-`max_stack_size`: The max stacks of the item's size, default is 64.
+`max_stack_size`: The max stacks of the item's size, default is 64. (integer format)
 
-`mining_speed`: speed of mining, default is 1. (TODO: find out how to use this)
+`mining_speed`: speed of mining, default is 1. (TODO: find out how to use this) (float format)
 
 # Example config
 
