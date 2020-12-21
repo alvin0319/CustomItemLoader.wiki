@@ -6,7 +6,7 @@ Before using this plugin, please check and use the following sections
 
 3. We are not responsible for any errors that are not related to my plugin or due to not reading the above
 
-4. This is not for edit existing item
+4. This is not for editing exist item
 
 # Note
 
