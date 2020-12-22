@@ -27,7 +27,7 @@ The `texture` property is the path of item texture. This will be located at `tex
 
 `can_destroy_in_creative`: if true, you can destroy the blocks in creative, default is false. (integer format)
 
-`creative_category`: This is the cartegory of item, 1 is construction, 2 is nature, 3 is items, default is 1. (boolen format)
+`creative_category`: This is the cartegory of item, 1 is construction, 2 is nature, 3 is items, default is 1. (integer format)
 
 `hand_equipped`: must be true to equip this on hand, default is true. (boolen format)
 
