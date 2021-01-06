@@ -35,6 +35,20 @@ The `texture` property is the path of item texture. This will be located at `tex
 
 `mining_speed`: speed of mining, default is 1. (TODO: find out how to use this) (float format)
 
+`durable`: if true, item will be registered as durable. you also need to set `max_durability` property. default is false. (boolen format)
+
+`max_durability`: This will set the max durability of item, no defaults for this property. (integer format)
+
+`food`: if true, item will be registered as food so that players can eat this item. default is false. (boolen format)
+
+`can_always_eat`: if true, player can eat this item always (even player doesn't hungery). default is false. (boolen format)
+
+`nutrition`: This will set the amount of hunger filled when eating an item. default is 1. (integer format)
+
+`saturation`: This will set the amount of saturation to be filled when ingesting an item. default is 1. (integer format)
+
+`residue`: This will set the item to be returned when eating an item. (ex: beet soup) default is empty (array format)
+
 # Example config
 
 ```yaml
@@ -50,4 +64,16 @@ items:
     durable: true
     max_durability: 64
     mining_speed: 10
+  customfood:
+    id: 1002
+    meta: 0
+    namespace: "custom:customfood"
+    name: customfood
+    food: true
+    can_always_eat: false
+    nutrition: 2
+    saturation: 1
+    residue:
+      id: 1 # this will give stone
+      meta: 0
 ```
